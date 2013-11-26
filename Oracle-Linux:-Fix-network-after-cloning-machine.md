@@ -4,14 +4,18 @@
 
 3. Solution:
 
-3.1. rm /etc/udev/rules.d/70-persistent-net.rules
+3.1. `rm /etc/udev/rules.d/70-persistent-net.rules`
 
-3.2. edit file /etc/sysconfig/networking/devices/ifcfg-eth0
+3.2. edit file **/etc/sysconfig/networking/devices/ifcfg-eth0**
 
-3.3. Find property: HWADDR
+3.3. Find property: **HWADDR**
 
 3.4. Either remove it or replace with current MAC address (Open VirtualBox interface -> Right click on your machine -> Settings -> Network -> Adapter 1: Advanced -> MAC Address)
 
-3.5 Reboot machine
+3.5. Reboot machine
+
+3.6. Verify network settings with 
+
+`ifconfig -a`
 
 ## [Back home](https://github.com/buuren/oracle-linux/wiki)
