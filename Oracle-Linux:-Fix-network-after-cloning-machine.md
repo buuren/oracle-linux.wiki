@@ -14,4 +14,4 @@
 
 3.5 Reboot machine
 
-[Back home](https://github.com/buuren/oracle-linux/wiki)
+## [Back home](https://github.com/buuren/oracle-linux/wiki)
