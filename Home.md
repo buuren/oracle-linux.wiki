@@ -19,3 +19,6 @@ Kernel:
 
 
 1. [Fix network after cloning Oracle Linux virtual machine.](https://github.com/buuren/oracle-linux/wiki/Oracle-Linux:-Fix-network-after-cloning-machine)
+
+
+2. [Oracle's UCM11g installation on Linux x86-64](https://github.com/buuren/oracle-linux/wiki/Oracle-Linux:-install-ucm11g)
