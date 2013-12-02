@@ -18,4 +18,10 @@
 
 `ifconfig -a`
 
+If there is still no IP:
+
+vi /etc/udev/rules.d/70-persistent-net.rules
+
+comment eth0 config rule and replace eth1 rule with "eth0" interface. Reboot
+
 ## [Back home](https://github.com/buuren/oracle-linux/wiki)
