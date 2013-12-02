@@ -22,4 +22,4 @@ Kernel:
 
 2. [Oracle's UCM11g installation on Linux x86-64](https://github.com/buuren/oracle-linux/wiki/Oracle-Linux:-install-ucm11g)
 
-2. [Samba installation and configuration (https://github.com/buuren/oracle-linux/wiki/Oracle-Linux:-samba)
+2. [Samba installation and configuration] (https://github.com/buuren/oracle-linux/wiki/Oracle-Linux:-samba)
