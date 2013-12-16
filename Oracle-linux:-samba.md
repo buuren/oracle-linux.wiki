@@ -32,11 +32,10 @@ Create network share and assign permissions:
 `chgrp -R sambauser /home/samba`
 
 Add share to samba config:
+
 > [sambashare]
 > browseable=yes
->
 > path = /home/samba/share
->
 > force group = +sambausers
 > valid users = @sambausers
 > write list = @sambausers
