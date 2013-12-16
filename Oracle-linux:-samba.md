@@ -1,9 +1,10 @@
 Login as root
 
 Install:
-1) yum install samba
 
+1) yum install samb
 Start:
+
 2) service smb start
 
 Create group and add some users to that group:
