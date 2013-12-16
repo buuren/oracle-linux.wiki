@@ -62,10 +62,32 @@ Reload config:
 
 `service smb reload`
 
-### Testing
+### Testing samba connections
 
-Windows
+1) Login to Linux server.
 
-Linux
+2) Find your ip-address:
+
+`hostname -I`
+
+**Windows**
+
+Press Win+R and type your ip:
+
+\\192.168.0.1
+
+4) In the logging box type samba1/your password
+
+**Linux**
+
+Create mount directory:
+
+`mkdir -p $HOME/sambashare`
+
+Mount share:
+
+`mount -t cifs -o rw,username=samba1,password=123 //192.168.0.1/sambashare $HOME/sambashare`
+
+
 
 ### Troubleshooting
