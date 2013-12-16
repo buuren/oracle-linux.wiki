@@ -1,3 +1,8 @@
+Samba installation and configuration for Oracle Linux.
+
+## Installation
+
+
 Login as root
 
 Install:
@@ -7,6 +12,8 @@ Install:
 Start:
 
 `service smb start`
+
+## Configuration
 
 Create group and add some users to that group:
 
@@ -50,3 +57,15 @@ Add share to samba config:
 > create mask = 0775
 >
 > force create mode = 775
+
+Reload config:
+
+`service smb reload`
+
+## Testing
+
+Windows
+
+Linux
+
+## Troubleshooting
