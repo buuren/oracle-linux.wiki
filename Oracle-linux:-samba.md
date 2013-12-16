@@ -74,7 +74,7 @@ Reload config:
 
 Press Win+R and type your ip:
 
-\\192.168.0.1
+`\\192.168.0.1`
 
 4) In the logging box type samba1/your password
 
