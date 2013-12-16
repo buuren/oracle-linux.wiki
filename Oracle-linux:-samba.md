@@ -33,6 +33,8 @@ Create network share and assign permissions:
 
 Add share to samba config:
 
+`vi /etc/samba/smb.conf`
+
 > [sambashare]
 >
 > browseable=yes
