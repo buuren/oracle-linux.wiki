@@ -1,6 +1,6 @@
 Samba installation and configuration for Oracle Linux.
 
-## Installation
+### Installation
 
 
 Login as root
@@ -13,7 +13,7 @@ Start:
 
 `service smb start`
 
-## Configuration
+### Configuration
 
 Create group and add some users to that group:
 
@@ -62,10 +62,10 @@ Reload config:
 
 `service smb reload`
 
-## Testing
+### Testing
 
 Windows
 
 Linux
 
-## Troubleshooting
+### Troubleshooting
