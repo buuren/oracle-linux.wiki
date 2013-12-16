@@ -64,9 +64,9 @@ Reload config:
 
 ### Testing samba connections
 
-1) Login to Linux server.
+Login to Linux server.
 
-2) Find your ip-address:
+Find your ip-address:
 
 `hostname -I`
 
@@ -76,7 +76,7 @@ Press Win+R and type your ip:
 
 `\\192.168.0.1`
 
-4) In the logging box type samba1/your password
+In the logging box type samba1/your password
 
 **Linux**
 
