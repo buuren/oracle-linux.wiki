@@ -11,11 +11,11 @@ https://github.com/buuren/oracle-linux/blob/master/ifup-local
 * `vi /etc/sysconfig/network-scripts/ifup-post*
 * At the end of the scripts you can see how notifications is done:
 
-# Notify programs that have requested notification
-do_netreport
+`# Notify programs that have requested notification`
+`do_netreport`
 
-if [ -x /sbin/ifup-local ]; then
-    /sbin/ifup-local ${DEVICE}
-fi
+`if [ -x /sbin/ifup-local ]; then`
+    `/sbin/ifup-local ${DEVICE}`
+`fi`
 
-exit 0
+`exit 0`
