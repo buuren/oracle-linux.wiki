@@ -9,7 +9,7 @@ https://github.com/buuren/oracle-linux/blob/master/ifup-local
 
 2) check your ifup-post script:
 
-* `vi /etc/sysconfig/network-scripts/ifup-post*`
+* `vi /etc/sysconfig/network-scripts/ifup-post`
 * At the end of the scripts you can see how notifications is done:
 
 > if [ -x /sbin/ifup-local ]; then
