@@ -12,6 +12,8 @@ https://github.com/buuren/oracle-linux/blob/master/ifup-local
 * At the end of the scripts you can see how notifications is done:
 
 > if [ -x /sbin/ifup-local ]; then
+>
 >     /sbin/ifup-local ${DEVICE}
+>
 > fi
 
