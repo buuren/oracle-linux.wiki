@@ -13,7 +13,7 @@ https://github.com/buuren/oracle-linux/blob/master/ifup-local
 
 > if [ -x /sbin/ifup-local ]; then
 >
->/sbin/ifup-local ${DEVICE}
+>  /sbin/ifup-local ${DEVICE}
 >
 > fi
 
