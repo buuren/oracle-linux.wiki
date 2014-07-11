@@ -17,3 +17,4 @@ https://github.com/buuren/oracle-linux/blob/master/ifup-local
 >
 > fi
 
+3) By default the script /sbin/ifup-local does not exist, so it needs to be created manually 
