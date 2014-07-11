@@ -3,7 +3,7 @@ Task: need to run custom shell script when certain network interface (eth0 for e
 1) create script 
 
 * `vi /sbin/ifup-local`
-* `chmod u+x /sbin/ifup-local`
+* `chmod o+x /sbin/ifup-local`
 
 https://github.com/buuren/oracle-linux/blob/master/ifup-local
 
