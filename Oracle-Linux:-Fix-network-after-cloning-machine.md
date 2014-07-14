@@ -8,6 +8,8 @@
 
 3.2. edit file **/etc/sysconfig/networking/devices/ifcfg-eth0**
 
+3.3. Remove UUID
+
 3.3. Find property: **HWADDR**
 
 3.4. Either remove it or replace with current MAC address (Open VirtualBox interface -> Right click on your machine -> Settings -> Network -> Adapter 1: Advanced -> MAC Address)
