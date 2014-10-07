@@ -113,8 +113,26 @@ Apply changes:
 
 > CLASSPATH=$ORACLE_HOME/jlib:$ORACLE_HOME/rdbms/jlib; export CLASSPATH
 
+> DISPLAY=YOUR.IP.GOES.HERE:0.0; export DISPLAY
+
 ### Installation
 
-1. Fix DISPLAY:
+2. Install xpdyinfo
 
-`export DISPLAY=YOUR.IP.GOES.HERE:0.0`
+`yum -y install xorg-x11-utils`
+
+3. Unziz both installation files into same folder
+
+`pwd`
+
+> /home/oracle/
+
+`ls`
+
+> p13390677_112040_Linux-x86-64_1of7.zip  p13390677_112040_Linux-x86-64_2of7.zip
+
+`unzip p13390677_112040_Linux-x86-64_1of7.zip`
+
+`unzip p13390677_112040_Linux-x86-64_2of7.zip`
+
+`./database/runInstaller`
