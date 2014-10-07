@@ -14,13 +14,13 @@ change SELinux=enforcing to SELinux=disabled
 
 1. Download database files part 1 and 2 from http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html (Linux x86-64). 
 
-3. Fix hostname:
+1. Fix hostname:
 
 * `vi /etc/hosts`
 
 > 192.28.54.117 oracle6.ucm10g oracle6
 
-4. Fix minimum parameter settings
+1. Fix minimum parameter settings
 
 Quick and dirty guide to install oracle database 11.2 on oracle linux 6. Use it for local installation only
 
@@ -36,15 +36,15 @@ change SELinux=enforcing to SELinux=disabled
 
 * `reboot`
 
-2.Download database files part 1 and 2 from http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html (Linux x86-64). 
+1. Download database files part 1 and 2 from http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html (Linux x86-64). 
 
-3.Fix hostname:
+1. Fix hostname:
 
 * `vi /etc/hosts`
 
 > 192.28.54.117 oracle6.ucm10g oracle6
 
-4. Fix minimum parameter settings
+1. Fix minimum parameter settings
 
 > fs.suid_dumpable = 1
 
@@ -74,7 +74,7 @@ Apply changes:
 
 `/sbin/sysctl -p`
 
-5. Change limits for oracle user:
+1. Change limits for oracle user:
 
 > oracle              soft    nproc   16384
 
@@ -86,7 +86,7 @@ Apply changes:
 
 > oracle              soft    stack   10240
 
-6. Create oracle user and groups (to install and run Oracle database as)
+1. Create oracle user and groups (to install and run Oracle database as)
 
 `groupadd -g 501 oinstall`
 
