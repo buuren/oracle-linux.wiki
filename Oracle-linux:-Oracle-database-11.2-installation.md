@@ -18,4 +18,4 @@ change SELinux=enforcing to SELinux=disabled
 
 * `vi /etc/hosts`
 
-> 172.28.54.117 oracle6.ucm10g oracle6
+> 192.28.54.117 oracle6.ucm10g oracle6
