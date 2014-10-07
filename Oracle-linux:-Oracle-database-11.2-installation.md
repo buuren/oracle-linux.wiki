@@ -24,6 +24,8 @@ change SELinux=enforcing to SELinux=disabled
 
 4.Fix minimum parameter settings
 
+`vi /etc/sysctl.conf`
+
 > fs.suid_dumpable = 1
 
 > fs.aio-max-nr = 1048576
