@@ -56,6 +56,8 @@ Apply changes:
 
 5.Change limits for oracle user:
 
+`vi /etc/security/limits.conf`
+
 > oracle              soft    nproc   16384
 
 > oracle              hard    nproc   16384
