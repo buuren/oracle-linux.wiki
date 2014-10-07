@@ -153,3 +153,7 @@ Apply changes:
 * Desktop class
 * change global name to what you have defined in Set password
 * Group name: oinstall
+
+After install run those 2 scripts. Done
+
+Move to: https://github.com/buuren/oracle-linux/wiki/Oracle:-ucm10g-installation
