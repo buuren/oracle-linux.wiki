@@ -64,10 +64,7 @@ Apply changes:
 
 6.Create oracle user and groups (to install and run Oracle database as)
 
-`groupadd -g 501 oinstall`
-
-`groupadd -g 502 dba`
-
-`useradd -u 502 -g oinstall -G dba oracle`
-
-`passwd oracle`
+* Group to manage oracle software config files `groupadd -g 501 oinstall` 
+* Group which will have access to manage software itself `groupadd -g 502 dba`
+* `useradd -u 502 -g oinstall -G dba oracle`
+* `passwd oracle`
