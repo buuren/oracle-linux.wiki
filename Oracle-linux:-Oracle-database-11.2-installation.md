@@ -47,6 +47,7 @@ change SELinux=enforcing to SELinux=disabled
 4. Fix minimum parameter settings
 
 > fs.suid_dumpable = 1
+
 > fs.aio-max-nr = 1048576
 > fs.file-max = 6815744
 > kernel.shmall = 2097152
