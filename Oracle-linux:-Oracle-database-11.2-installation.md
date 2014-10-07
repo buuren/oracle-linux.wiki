@@ -1,5 +1,7 @@
 Quick and dirty guide to install oracle database 11.2 on oracle linux 6. Use it for local installation only
 
+### Requirements:
+
 1.Disable firewall and Selinux:
 
 * `chkconfig iptables off`
@@ -68,3 +70,51 @@ Apply changes:
 * Group which will have access to manage software itself `groupadd -g 502 dba`
 * `useradd -u 502 -g oinstall -G dba oracle`
 * `passwd oracle`
+
+7.Some hack...
+
+`vi /etc/security/limits.d/90-nproc.conf`
+
+> * - nproc 16384
+
+> root       soft    nproc     unlimited
+
+8.Create install dir
+
+`mkdir -p /u01/app/oracle/product/11.2.0/db_1`
+
+`chown -R oracle:oinstall /u01`
+
+`chmod -R 775 /u01`
+
+9. Fix environment variables for oracle user ($HOME/.bash_profile)
+
+> # Oracle Settings
+
+> TMP=/tmp; export TMP
+
+> TMPDIR=$TMP; export TMPDIR
+
+> ORACLE_HOSTNAME=ol6-112.localdomain; export ORACLE_HOSTNAME
+
+> ORACLE_UNQNAME=DB11G; export ORACLE_UNQNAME
+
+> ORACLE_BASE=/u01/app/oracle; export ORACLE_BASE
+
+> ORACLE_HOME=$ORACLE_BASE/product/11.2.0/db_1; export ORACLE_HOME
+
+> ORACLE_SID=DB11G; export ORACLE_SID
+
+> PATH=/usr/sbin:$PATH; export PATH
+
+> PATH=$ORACLE_HOME/bin:$PATH; export PATH
+
+> LD_LIBRARY_PATH=$ORACLE_HOME/lib:/lib:/usr/lib; export LD_LIBRARY_PATH
+
+> CLASSPATH=$ORACLE_HOME/jlib:$ORACLE_HOME/rdbms/jlib; export CLASSPAT
+
+### Installation
+
+1. Fix DISPLAY:
+
+export DISPLAY=YOUR.IP.GOES.HERE:0.0
