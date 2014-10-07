@@ -12,6 +12,10 @@ change SELinux=enforcing to SELinux=disabled
 
 * `reboot`
 
-2. Download database files part 1 and 2 from http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html (Linux x86-64)
+2. Download database files part 1 and 2 from http://www.oracle.com/technetwork/database/enterprise-edition/downloads/index.html (Linux x86-64). 
 
-3. 
+3. Fix hostname:
+
+* `vi /etc/hosts`
+
+> 172.28.54.117 oracle6.ucm10g oracle6
