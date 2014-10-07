@@ -1,9 +1,5 @@
 Quick and dirty guide to install oracle database 11.2 on oracle linux 6. Use it for local installation only
 
-fix for eth0:
-
-
-
 1. Disable firewall and Selinux:
 
 * `chkconfig iptables off`
