@@ -69,3 +69,7 @@ change SELinux=enforcing to SELinux=disabled
 > net.core.wmem_default = 262144
 
 > net.core.wmem_max = 1048586
+
+Apply changes:
+
+`/sbin/sysctl -p`
