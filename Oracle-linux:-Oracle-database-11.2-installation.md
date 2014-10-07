@@ -151,5 +151,5 @@ Apply changes:
 * no updates
 * Create and configure database
 * Desktop class
-* All variables should be gathered from your environment values. Set password
+* change global name to what you have defined in Set password
 * Group name: oinstall
