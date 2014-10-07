@@ -73,3 +73,15 @@ change SELinux=enforcing to SELinux=disabled
 Apply changes:
 
 `/sbin/sysctl -p`
+
+5. Change limits for oracle user:
+
+> oracle              soft    nproc   16384
+
+> oracle              hard    nproc   16384
+
+> oracle              soft    nofile  4096
+
+> oracle              hard    nofile  65536
+
+> oracle              soft    stack   10240
