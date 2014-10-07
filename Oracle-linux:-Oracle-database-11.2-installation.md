@@ -32,7 +32,7 @@ change SELinux=enforcing to SELinux=disabled
 
 > kernel.shmall = 2097152
 
-> kernel.shmmax = 536870912
+> kernel.shmmax = 2073047040
 
 > kernel.shmmni = 4096
 
@@ -115,13 +115,17 @@ Apply changes:
 
 > DISPLAY=YOUR.IP.GOES.HERE:0.0; export DISPLAY
 
+10. Some more packages
+
+`yum install compat-libcap1 compat-libstdc++-33 libstdc++-devel gcc gcc-c++ ksh libaio-devel`
+
 ### Installation
 
-2. Install xpdyinfo
+1.Install xpdyinfo
 
 `yum -y install xorg-x11-utils`
 
-3. Unziz both installation files into same folder
+2.Unziz both installation files into same folder
 
 `pwd`
 
@@ -136,3 +140,12 @@ Apply changes:
 `unzip p13390677_112040_Linux-x86-64_2of7.zip`
 
 `./database/runInstaller`
+
+3.Installation
+
+`no email`
+`no updates`
+`Create and configure database`
+`Desktop class`
+`All variables should be gathered from your environment values. Set password
+`Group name: oinstall`
