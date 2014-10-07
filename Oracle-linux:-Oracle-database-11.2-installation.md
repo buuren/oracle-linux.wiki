@@ -143,9 +143,9 @@ Apply changes:
 
 3.Installation
 
-`no email`
-`no updates`
-`Create and configure database`
-`Desktop class`
-`All variables should be gathered from your environment values. Set password
-`Group name: oinstall`
+* no email
+* no updates
+* Create and configure database
+* Desktop class
+* All variables should be gathered from your environment values. Set password
+* Group name: oinstall
