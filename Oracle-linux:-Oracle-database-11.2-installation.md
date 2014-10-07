@@ -117,4 +117,4 @@ Apply changes:
 
 1. Fix DISPLAY:
 
-export DISPLAY=YOUR.IP.GOES.HERE:0.0
+`export DISPLAY=YOUR.IP.GOES.HERE:0.0`
