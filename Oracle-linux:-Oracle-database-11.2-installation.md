@@ -85,3 +85,13 @@ Apply changes:
 > oracle              hard    nofile  65536
 
 > oracle              soft    stack   10240
+
+6. Create oracle user and groups (to install and run Oracle database as)
+
+`groupadd -g 501 oinstall`
+
+`groupadd -g 502 dba`
+
+`useradd -u 502 -g oinstall -G dba oracle`
+
+`passwd oracle`
