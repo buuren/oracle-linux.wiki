@@ -12,3 +12,5 @@ This guide assumes you already have Oracle Database 11.2 installed
 * `create user WCM identified by WCM;`
 * `alter profile default limit password_life_time unlimited;`
 * `alter user WCM identified by WCM;`
+
+### Download all packages
