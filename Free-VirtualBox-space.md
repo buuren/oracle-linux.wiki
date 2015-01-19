@@ -13,3 +13,9 @@ Install deps: yum install e2fsprogs-dev*
 * delete empty blocks: zerofree -v /deb/sdb1
 * halt system
 * Now VBOX can shrink disk: VBoxManage modifyhd my-large-file.vdi –compact
+
+If you need to shrink root volume:
+
+* boot in rescue mode
+* mount as read only
+* same as before
